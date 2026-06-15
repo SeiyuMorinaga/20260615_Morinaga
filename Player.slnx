@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Player/Player1.csproj" />
+  <Project Path="RPGGame/RPGGame.csproj" Id="dcd9bd58-82d2-46a5-883e-bb0063c80807" />
+</Solution>
